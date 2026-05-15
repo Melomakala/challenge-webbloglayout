@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style/style.css">
+  <title>BlogMagazineBro</title>
+</head>
+
+<body>
+  <header>
+    <div class="header-top">
+      <div class="wraper">
+        <div class="header-top-content">
+          <ul>
+            <li>
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="fa-brands fa-instagram"></i></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+            </li>
+          </ul>
+
+          <ul>
+            <li>
+              <a href="tel:+77 77777">
+                <span>+77 77777</span>
+                <span class="icon-header-top"><i class="fa-solid fa-phone"></i></span>
+              </a>
+            </li>
+            <li>
+              <a href="mailto:support@solaaoi.com">
+                <span>support@solaaoi.com</span>
+                <span class="icon-header-top"><i class="fa-regular fa-envelope"></i></span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+
+    <div class="logo">
+      <div class="wraper">
+        <span><i class="fa-solid fa-blog"></i>MagazineBro</span>
+      </div>
+    </div>
+
+
+    <nav class="wraper">
+      <span class="menu"><i class="fa-solid fa-bars"></i> MENU</span>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="archive.html">ARCHIVE</a></li>
+        <li><a href="category.html">CATEGORY</a></li>
+        <li class="nav-dropdown">
+          <a href="#">POST&nbsp;TYPE&nbsp;<i class="fa-solid fa-caret-down"></i></a>
+          <ul class="nav-dropdown-content">
+            <li><a href="strandard-post.html">Standard Post</a></li>
+            <li><a href="image-post.html">Image Post</a></li>
+            <li><a href="gallery-post.html">Gallery Post</a></li>
+            <li><a href="video-post.html">Video Post</a></li>
+            <li><a href="audio-post.html">Audio Post</a></li>
+          </ul>
+        </li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+      </ul>
+      <div class="search-bar">
+        <input class="search-input" type="text" placeholder="Search">
+        <span><i class="search-icon fa-solid fa-magnifying-glass"></i></span>
+      </div>
+    </nav>
+    <div class="nav-side">
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="archive.html">ARCHIVE</a></li>
+        <li><a href="category.html">CATEGORY</a></li>
+        <li class="nav-side-dropdown">
+          <a href="#">POST&nbsp;TYPE&nbsp;<i class="fa-solid fa-caret-down"></i></a>
+          <ul class="nav-side-dropdown-content">
+            <li><a href="strandard-post.html">Standard Post</a></li>
+            <li><a href="image-post.html">Image Post</a></li>
+            <li><a href="gallery-post.html">Gallery Post</a></li>
+            <li><a href="video-post.html">Video Post</a></li>
+            <li><a href="audio-post.html">Audio Post</a></li>
+          </ul>
+        </li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+      </ul>
+    </div>
+    <div class="nav-side-overlay"></div>
+  </header>
+  <main>
+    <!-- top is here bro -->
+    <section>
+        <div class="wraper">
+          <div class="top-content">
+            <div class="route">
+                <span>Contact</span>
+                <p>Home>Contact</p>
+            </div>
+          </div>
+      </section>
+    <!-- end of top bro -->
+    <section>
+      <div class="wraper">
+        <div class="contact">
+            <div id="googleMap" style="width:100%;height:400px;"></div>
+                <script>
+                    function myMap() {
+                    var mapProp= {
+                    center:new google.maps.LatLng(51.508742,-0.120850),
+                    zoom:5,
+                    };
+                    var map = new google.maps.Map(document.getElementById("googleMap"),mapProp);
+                    }
+                </script>
+                <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_KEY&callback=myMap"></script>
+            <div class="contact-form">
+                <div class="contact-info">
+                    <div class="contact-info-rows">
+                        <div class="icon"><i class="fa-solid fa-house"></i></div>
+                        <div class="info">
+                            <h5>Loiad,Thailand</h5>
+                            <p>99/99 Samui breach road</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-rows">
+                        <div class="icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="info">
+                            <h5>+77 777777</h5>
+                            <p>Mon to Thu 9am to 6 pm</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-rows">
+                        <div class="icon"><i class="fa-regular fa-envelope"></i></div>
+                        <div class="info">
+                            <h5>support@soraaoi.com</h5>
+                            <p>Send us your query</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-input">
+                    <input type="text" placeholder="Enter your name">
+                    <input type="email" placeholder="Enter your email address">
+                    <input type="text" placeholder="Enter Subject">
+                    <textarea name="" rows="5" placeholder="Enter Message" id=""></textarea>
+                </div>
+            </div>
+            <span class="submit-contact">SEND MESSAGE</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wraper">
+      <div class="footer-content">
+        <div class="footer-section mr">
+          <h3>
+            Top Products
+          </h3>
+          <ul>
+            <li><a href="#">Managed Website</a></li>
+            <li><a href="#">Manage Reputation</a></li>
+            <li><a href="#">Power Tools</a></li>
+            <li><a href="#">Marketing Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>
+            Quick-link
+          </h3>
+          <ul>
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">Brand Assets</a></li>
+            <li><a href="#">Investor Relations</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>
+            Features
+          </h3>
+          <ul>
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">Brand Assets</a></li>
+            <li><a href="#">Investor Relations</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>
+            Resources
+          </h3>
+          <ul>
+            <li><a href="#">Guides</a></li>
+            <li><a href="#">Research</a></li>
+            <li><a href="#">Experts</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>
+            Instragram Feed
+          </h3>
+          <ul class="instagram-feed">
+            <li><img src="https://plus.unsplash.com/premium_photo-1730828573938-003e14f210f4?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""></li>
+            <li><img src="https://plus.unsplash.com/premium_photo-1736338574018-9805477fb65f?q=80&w=1472&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""></li>
+            <li><img src="https://images.unsplash.com/photo-1737385024688-41bfd7d3ed13?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""></li>
+            <li><img src="https://images.unsplash.com/photo-1736754075245-2d2a75639fea?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""></li>
+            <li><img src="https://plus.unsplash.com/premium_photo-1736782400256-78c23f2d3a68?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""></li>
+            <li><img src="https://images.unsplash.com/photo-1736580602219-03866c53ec2d?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""></li>
+            <li><img src="https://images.unsplash.com/photo-1736880705369-e345ec5fa278?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""></li>
+            <li><img src="https://images.unsplash.com/photo-1736687107097-0022360964fb?q=80&w=1430&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt=""></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-copyright">
+        <div class="copyright-left">
+          <span>Copyright ©2025 All rights reserved | This template is made with e412thj19zeta7</span>
+        </div>
+        <div class="copyright-right">
+          <ul>
+            <li>
+              <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            </li>
+            <li class="mr-f">
+              <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            </li>
+            <li class="mr-f">
+              <a href="#"><i class="fa-brands fa-instagram"></i></i></a>
+            </li>
+            <li class="mr-f">
+              <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
